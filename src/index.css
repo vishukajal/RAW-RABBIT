@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+:root {
+  --void: #070707;
+  --void-surface: #121212;
+  --void-elevated: #1A1A1A;
+  --origin: #F7F8F6;
+  --origin-surface: #FFFFFF;
+  --origin-subtle: #ECEEE9;
+  --line-dark: rgba(247, 248, 246, 0.16);
+  --line-dark-strong: rgba(247, 248, 246, 0.32);
+  --line-light: rgba(7, 7, 7, 0.14);
+  --line-light-strong: rgba(7, 7, 7, 0.28);
+  --text-light-secondary: rgba(247, 248, 246, 0.65);
+  --text-dark-secondary: rgba(7, 7, 7, 0.68);
+  --hover-silver: #C1C2C0;
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    background-color: var(--void);
+    color: var(--origin);
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--void);
+    color: var(--origin);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+
+  .font-serif-accent {
+    font-family: "Fraunces", Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid #F7F8F6;
+    outline-offset: 2px;
+  }
+}
+
+.arc-light-scope a:focus-visible,
+.arc-light-scope button:focus-visible,
+.arc-light-scope input:focus-visible,
+.arc-light-scope select:focus-visible,
+.arc-light-scope textarea:focus-visible {
+  outline: 2px solid #070707;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: #F7F8F6;
+  color: #070707;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

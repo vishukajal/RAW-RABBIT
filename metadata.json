@@ -1,0 +1,6 @@
+{
+  "name": "RAW by Rabbitt",
+  "description": "Production AI agent gateway and single-trace platform: Build & Run, Observe & Trace, Optimise, Attribute, and Secure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
